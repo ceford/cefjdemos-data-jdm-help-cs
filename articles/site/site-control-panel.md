@@ -66,6 +66,12 @@ symbol plus, odkazuje na formulář pro vytvoření nové položky.
   oblastí administrace Joomly. Zde lze měnit mnoho možností, mimo jiné časové
   pásmo, jazyk, konfiguraci serveru, nastavení relací a metadata.
 
+#### Panel oznámení
+
+Ukazuje, zda něco vyžaduje vaši pozornost, například aktualizace, změněné přepisy nebo naléhavé žádosti o ochranu osobních údajů. Zelená znamená, že je vše v pořádku. Oranžová nebo červená znamená, že byste se měli podívat: výběrem oznámení přejdete na správnou stránku.
+
+Oznámení o rozšířeních je červené, pokud jsou k dispozici aktualizace. Od verzí Joomla 5.4.9 a 6.2 také uvádí název každého rozšíření, které má bezpečnostní aktualizaci. Tyto aktualizace nainstalujte jako první.
+
 ## Tipy
 
 Přístup z jiných stránek: vyberte logo Joomla.

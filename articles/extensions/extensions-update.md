@@ -35,6 +35,17 @@ Některé prvky této stránky jsou popsány v samostatných
 
 ![Seznam aktualizací rozšíření](../../../cs/images/extensions/extensions-update/01-update-list.png)
 
+## Bezpečnostní aktualizace
+
+Od verzí Joomla 5.4.9 a 6.2 štítek pod názvem ukazuje, že aktualizace opravuje bezpečnostní problém a jak je tento problém závažný:
+
+- **Critical** (kritická) nebo **Vysoká**: červený štítek. Nainstalujte aktualizaci co nejdříve.
+- **Střední** nebo **Nízká**: oranžový štítek.
+
+Štítek ukazuje nejzávažnější problém opravený od verze, kterou máte nainstalovanou. Může jít o problém opravený v dřívější verzi, než je ta nyní dostupná.
+
+Tyto informace poskytuje vývojář rozšíření. Bezpečnostní problém může opravovat i aktualizace bez štítku.
+
 ## Tipy
 
 - Na této obrazovce budou uvedena pouze rozšíření, která podporují aktualizační systém Joomla!. Pokud používáte rozšíření, která aktualizační systém nepodporují, nebo si nejste jisti, navštivte webové stránky vývojáře rozšíření.
